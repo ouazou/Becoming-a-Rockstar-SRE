@@ -1,4 +1,4 @@
-variable "env" {
+variable "subnet_suffix" {
       
     }
 
@@ -17,6 +17,6 @@ variable "region_name" {
 }
 
 
-variable "private_subnet" {
+variable "private_subnet_ip_range" {
   
 }

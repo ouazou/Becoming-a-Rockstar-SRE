@@ -16,7 +16,7 @@
 
 variable "vpc_network_self_link" {}
 variable "private_subnet_name" { description = " Subnet ip range"}
-variable "env" { }
+variable "subnet_suffix" { }
 variable "vpc_name" {}
 variable "region_name" {}
 variable "zone" {}

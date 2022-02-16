@@ -1,0 +1,11 @@
+{
+     "name":"rq-4-5-4-b",
+     "direction"     :"EGRESS",
+     "denies"    :[{
+         "protocol":"ICMP"
+         }],
+    "target_tags":["bb"],
+    "destination_ranges":["8.8.8.8/32"] ,
+    "priority":"1009"
+ }
+    

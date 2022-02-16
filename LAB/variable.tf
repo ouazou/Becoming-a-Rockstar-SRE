@@ -2,10 +2,10 @@ variable "var_project" {
          type = string
     }
 
-variable "var_env_a" {
+variable "var_subnet_suffix_a" {
          type = string
     }
-variable "var_env_b" {
+variable "var_subnet_suffix_b" {
          type = string
     }
 variable "var_vpc_name" { 
@@ -47,5 +47,3 @@ variable "var_vpn_destination_ip_range" {
   description = "Router Interface IP Range"
   type        = string
 }
-
-

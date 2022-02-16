@@ -1,0 +1,12 @@
+
+{
+      "name":"rq-4-3-1-b-01",
+      "direction"     :"INGRESS",
+      "allows"    :[{
+          "protocol":"ICMP"
+          }],
+      "source_tags":["ba"],
+      "target_tags":["bb"],
+      "priority":"1000"
+}
+    

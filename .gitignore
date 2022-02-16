@@ -1,0 +1,9 @@
+/FW_RULES/.terraform.lock.hcl
+/FW_RULES/.terraform
+/FW_RULES/terraform.tfstate.d
+/LAB/.terraform.lock.hcl
+/LAB/.terraform
+/LAB/terraform.tfstate.d
+/STATIC_IP/.terraform.lock.hcl
+/STATIC_IP/.terraform
+/STATIC_IP/terraform.tfstate.d

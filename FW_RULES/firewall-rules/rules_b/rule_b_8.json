@@ -1,0 +1,18 @@
+{
+    "name":"rq-4-5-23-b",
+    "direction"     :"EGRESS",
+    "allows"    :[
+        {
+            "protocol":"ICMP"
+        },
+        {
+            "protocol":"TCP",
+            "ports":["22"]
+        }
+    ],
+   "target_tags":["bb"],
+   "destination_ranges     ":["34.135.17.147/32"],
+   "//comment": "AB public address range",
+    "priority":"1008"
+}
+    

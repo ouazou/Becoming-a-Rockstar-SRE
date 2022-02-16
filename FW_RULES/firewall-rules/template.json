@@ -1,0 +1,20 @@
+{
+      "name":"fwrule-a-01",
+      "direction"     :"INGRESS",
+      "allows"    :[{
+          "protocol":"",
+          "ports": ""
+          }],
+     
+      "denies":[{
+          "protocol":"",
+          "ports":""
+      }],
+      "source_ranges          ":[""],
+      "source_tags            ":[""],
+      "source_service_accounts":[""],
+      "target_tags            ":[""],
+      "target_service_accounts":[""],
+      "destination_ranges     ":[""]
+}
+    

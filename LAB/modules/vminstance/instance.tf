@@ -1,5 +1,5 @@
 resource "google_compute_instance" "vm" {
-  name         = "${format("%s","vm-${var.vpc_name}${var.env}-1")}"
+  name         = "${format("%s","vm-${var.vpc_name}${var.subnet_suffix}-1")}"
   machine_type  = "f1-micro"
   zone          =   "${format("%s","${var.region_name}-${var.zone}")}"
   tags          =  "${var.vm_tags}"

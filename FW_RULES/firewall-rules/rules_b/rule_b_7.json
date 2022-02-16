@@ -1,0 +1,14 @@
+{
+    "name":"rq-4-5-1-b",
+    "direction"     :"EGRESS",
+    "denies"    :[
+        {
+            "protocol":"TCP",
+            "ports":["80"]
+        }],
+   "target_tags":["bb"],
+   "destination_ranges     ":["34.135.17.147/32"],
+   "//comment": "AB public address range",
+    "priority":"1007"
+}
+    

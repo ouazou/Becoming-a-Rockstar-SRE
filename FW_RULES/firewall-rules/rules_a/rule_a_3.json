@@ -1,0 +1,11 @@
+{
+      "name":"rq-4-2-1-a-02",
+      "direction"     :"INGRESS",
+      "denies"    :[{
+          "protocol":"ICMP"
+          }],
+      "source_tags":["ab"],
+      "target_tags":["aa"],
+      "priority":"1000"
+}
+    

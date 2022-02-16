@@ -1,0 +1,12 @@
+{
+    "name":"rq-4-4-4-b-02",
+    "direction"     :"INGRESS",
+    "denies"    :[{
+        "protocol":"tcp",
+        "ports":["22"]
+        }],
+    "source_ranges":["0.0.0.0/0"],
+    "target_tags":["bb"],
+    "priority":"1006"
+   
+}
