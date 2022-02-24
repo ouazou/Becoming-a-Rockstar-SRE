@@ -60,6 +60,7 @@ resource "google_compute_route" "vpn-route" {
   dest_range = var.vpn_destination_ip_range
   priority   = 1000
   next_hop_vpn_tunnel =  google_compute_vpn_tunnel.vpn-tunnel-classic.name
+  tags         = var.tags
 }
 
 

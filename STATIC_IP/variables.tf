@@ -12,3 +12,7 @@ variable "region" {
   description = "GCP region"
 }
 
+variable "zone" {
+  type        = string
+  description = "GCP zone"
+}

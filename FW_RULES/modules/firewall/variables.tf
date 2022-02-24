@@ -8,8 +8,8 @@ variable "vpc_name" {
   
 }
 
-variable "fwrules" {
-  type = list(object({
+variable "fwrule" {
+  type = object({
     name          = string
     direction     = string
     allows        = optional(list(object({
@@ -30,6 +30,5 @@ variable "fwrules" {
     destination_ranges      = optional(list(string))
     priority = string
   }
-  )
   )
 }

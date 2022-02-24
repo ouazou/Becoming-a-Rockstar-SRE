@@ -7,8 +7,8 @@
             "ports":["80"]
         }],
    "target_tags":["bb"],
-   "destination_ranges     ":["34.135.17.147/32"],
+   "destination_ranges":["34.69.198.210/32"],
    "//comment": "AB public address range",
-    "priority":"1007"
+    "priority":"10700"
 }
     

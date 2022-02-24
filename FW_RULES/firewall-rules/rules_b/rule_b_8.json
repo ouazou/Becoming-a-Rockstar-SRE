@@ -11,8 +11,8 @@
         }
     ],
    "target_tags":["bb"],
-   "destination_ranges     ":["34.135.17.147/32"],
+   "destination_ranges":["34.69.198.210/32"],
    "//comment": "AB public address range",
-    "priority":"1008"
+    "priority":"10900"
 }
     

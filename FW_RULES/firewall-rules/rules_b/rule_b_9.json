@@ -6,6 +6,6 @@
          }],
     "target_tags":["bb"],
     "destination_ranges":["8.8.8.8/32"] ,
-    "priority":"1009"
+    "priority":"10800"
  }
     

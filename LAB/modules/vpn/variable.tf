@@ -27,3 +27,8 @@ variable "vpn_destination_ip_range" {
   type        = string
 }
 
+variable "tags" {
+  type = list(string)
+}
+
+ 

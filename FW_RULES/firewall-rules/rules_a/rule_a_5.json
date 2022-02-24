@@ -6,6 +6,6 @@
           }],
       "source_ranges":["0.0.0.0/0"],
       "target_tags":["ab"],
-      "priority":"1000"
+      "priority":"10500"
 }
     

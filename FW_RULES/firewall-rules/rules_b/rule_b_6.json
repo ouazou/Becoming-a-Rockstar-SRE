@@ -7,6 +7,6 @@
         }],
     "source_ranges":["0.0.0.0/0"],
     "target_tags":["bb"],
-    "priority":"1006"
+    "priority":"10600"
    
 }

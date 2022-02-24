@@ -1,4 +1,4 @@
-[
+
 {
       "name":"rq-4-1-4-a",
       "direction"     :"INGRESS",
@@ -7,6 +7,5 @@
           }],
       "source_tags":["ba"],
       "target_tags":["aa"],
-      "priority":"1000"
+      "priority":"10100"
 }
-]

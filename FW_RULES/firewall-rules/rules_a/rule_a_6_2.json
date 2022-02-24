@@ -1,5 +1,5 @@
 {
-      "name":"rq-4-4-4-a-01",
+      "name":"rq-4-4-4-a-02",
       "direction"     :"INGRESS",
       "denies"    :[{
           "protocol":"tcp",
@@ -7,7 +7,7 @@
           }],
       "source_ranges":["0.0.0.0/0"],
       "target_tags":["ab"],
-      "priority":"1000"
+      "priority":"10620"
      
 }
     

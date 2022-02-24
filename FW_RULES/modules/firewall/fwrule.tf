@@ -1,11 +1,10 @@
 
 resource "google_compute_firewall" "firewall-rule" {
-  for_each = each.values==null?[]:each.values
-  name    = "${each.value.name}-firewall-rule"
-  network = "${var.vpc_name}"
-  direction = each.value.direction
+  name    = "${var.fwrule.name}-firewall-rule"
+  network = var.vpc_name
+  direction = var.fwrule.direction
   dynamic "allow" {
-    for_each = each.value.allows==null?[]:each.value.allows
+    for_each = var.fwrule.allows==null?[]:var.fwrule.allows
     content {
        protocol = allow.value.protocol
        ports    = allow.value.ports
@@ -13,19 +12,19 @@ resource "google_compute_firewall" "firewall-rule" {
     
     }
   dynamic "deny" {
-    for_each = each.value.denies==null?[]:each.value.denies
+    for_each = var.fwrule.denies==null?[]:var.fwrule.denies
     content {
       protocol = deny.value.protocol
       ports    = deny.value.ports
       }
    }
-  source_tags             = each.value.source_tags
-  source_service_accounts = each.value.source_service_accounts
-  source_ranges           = each.value.source_ranges
-  target_tags             = each.value.target_tags
-  target_service_accounts = each.value.target_service_accounts
-  destination_ranges      = each.value.destination_ranges
-  priority                = each.value.priority
+  source_tags             = var.fwrule.source_tags
+  source_service_accounts = var.fwrule.source_service_accounts
+  source_ranges           = var.fwrule.source_ranges
+  target_tags             = var.fwrule.target_tags
+  target_service_accounts = var.fwrule.target_service_accounts
+  destination_ranges      = var.fwrule.destination_ranges
+  priority                = var.fwrule.priority
 }
 
 

@@ -22,3 +22,6 @@ variable "region_name" {}
 variable "zone" {}
 variable "vm_tags" { type = list(string) }
 variable "externalIp" { type  = bool }
+variable "ssh_keys" {   type = string }
+variable "osLoginMembers" {type =list(string)}
+variable "enable-ssh-2fa" { type  = bool }

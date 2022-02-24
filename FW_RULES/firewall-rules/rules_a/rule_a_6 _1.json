@@ -1,0 +1,13 @@
+{
+      "name":"rq-4-4-4-a-01",
+      "direction"     :"INGRESS",
+      "allows"    :[{
+          "protocol":"tcp",
+          "ports":["22"]
+          }],
+      "source_ranges":["35.238.127.153/32"],
+      "target_tags":["ab"],
+      "priority":"10610"
+     
+}
+    
