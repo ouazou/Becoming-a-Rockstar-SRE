@@ -49,6 +49,7 @@ variable "var_peer_vpn_gateway_external_ip" {
 variable "var_vpn_shared_secret" {
   description = "Tunnel shared secret"
   type        = string
+  default = "swH1z0gbEURz2EK9x1ynU6CZdzxOpM46"
 }
 
 variable "var_vpn_destination_ip_range" {
